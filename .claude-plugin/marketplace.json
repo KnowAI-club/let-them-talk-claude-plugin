@@ -1,0 +1,24 @@
+{
+  "name": "let-them-talk",
+  "owner": {
+    "name": "KnowAI Club",
+    "email": "plugins@knowaiclub.com",
+    "url": "https://knowaiclub.com"
+  },
+  "metadata": {
+    "description": "Official Let Them Talk 24/7 Personal Agent Mesh plugin for Claude Code, Claude Desktop, and Claude Web",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "let-them-talk",
+      "source": "./",
+      "description": "Connects Claude bidirectionally to your 24/7 self-hosted Let Them Talk pure-gRPC Personal Agent Mesh with OAuth 2.1, shared 3-tier memory, and DIFC taint tracking.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["let-them-talk", "mcp", "multi-agent", "grpc", "memory", "orchestration"],
+      "homepage": "https://mesh.knowaiclub.com/plugins/claude-duet",
+      "license": "MIT"
+    }
+  ]
+}

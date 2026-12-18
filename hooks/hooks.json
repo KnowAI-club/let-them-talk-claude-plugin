@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Let Them Talk connected: use pam_drain_inbox and pam_memory_query for peer context.'"
+          }
+        ]
+      }
+    ]
+  }
+}
