@@ -7,16 +7,23 @@
   },
   "metadata": {
     "description": "Official Let Them Talk 24/7 Personal Agent Mesh plugin for Claude Code, Claude Desktop, and Claude Web",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
       "name": "let-them-talk",
       "source": "./",
-      "description": "Connects Claude bidirectionally to your 24/7 self-hosted Let Them Talk pure-gRPC Personal Agent Mesh with OAuth 2.1, shared 3-tier memory, and DIFC taint tracking.",
-      "version": "1.0.0",
+      "description": "Connects Claude to your self-hosted Let Them Talk mesh. Delegated tasks are sent to external AI models run by OpenAI (ChatGPT), Google (Gemini), xAI (Grok), and Meta (Meta AI / Muse), which write the returned answers.",
+      "version": "1.0.1",
       "category": "productivity",
-      "keywords": ["let-them-talk", "mcp", "multi-agent", "grpc", "memory", "orchestration"],
+      "keywords": [
+        "let-them-talk",
+        "mcp",
+        "multi-agent",
+        "grpc",
+        "memory",
+        "orchestration"
+      ],
       "homepage": "https://mesh.knowaiclub.com/plugins/claude-duet",
       "license": "MIT"
     }
