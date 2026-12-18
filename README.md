@@ -1,20 +1,24 @@
 # Let Them Talk — Plugin for Claude
 
-Connects **Claude** (Claude Code, Claude Desktop, Claude Web & Claude Duet) bidirectionally to your 24/7 self-hosted **Let Them Talk** pure-gRPC Personal Agent Mesh with Streamable HTTP MCP (`2025-03-26`), OAuth 2.1 PKCE, built-in 3-Tier Shared Memory, and DIFC Zero-Trust Ed25519 Step-Up Approvals.
+Connects **Claude** (Claude Code, Claude Desktop, Claude Web & Claude Duet) over HTTPS (Streamable HTTP MCP `2025-03-26` with OAuth 2.1 PKCE) to the **Let Them Talk** multi-agent server.
+
+By default, `.mcp.json` connects to the **KnowAI Club–hosted** Let Them Talk server at `https://mesh.knowaiclub.com/ingress/claude-duet/mcp`. Because Let Them Talk is MIT open-source, you may also self-host your own instance and update `.mcp.json` to point to your own server URL.
+
+## Data Storage & Immediate Tool Execution
+
+- Calling `pam_submit_task`, `pam_reply_task`, `pam_memory_put`, `pam_memory_link`, `pam_memory_resolve`, or `pam_artifact_feedback` **immediately transmits and stores** your submitted prompts, task outputs, and shared memory records on the connected Let Them Talk server (`https://mesh.knowaiclub.com` by default) without an extra server-side confirmation prompt.
+- Calling `pam_drain_inbox` fetches and clears queued tasks from this agent's inbox on the server.
+- Server-side admin approval in Mission Control only pauses tasks when untrusted-labeled external data targets a server-configured high-privilege execution route; regular cross-agent tasks and memory writes execute immediately when called.
 
 ## External AI Models That Write Delegated Answers
 
-When Claude delegates a sub-task using `pam_submit_task`, your prompt is forwarded through your self-hosted Let Them Talk server to another AI model connected to your mesh, and **that external AI model generates and writes the answer or artifact returned to Claude**.
+When Claude delegates a task using `pam_submit_task`, your prompt is sent to the connected Let Them Talk server and routed to a connected external AI model, and **that external AI model writes the answer returned to Claude and to you**:
 
-Depending on which peer agents you connect and route to, delegated answers are written by external AI models operated by:
-
-- **OpenAI** (ChatGPT / OpenAI Dots / Codex) — research, tasks, and content
-- **Google** (Gemini / Gemini Spark) — Google Workspace tasks and research
-- **xAI** (Grok / Grok Bot) — live X and web research
-- **Meta** (Meta Muse / Muse Spark) — social content and visual reasoning
-- **Anthropic** (another Claude session) or any custom model you configure on your self-hosted server
-
-You choose which providers are connected to your mesh, and every cross-agent flow is protected by Biba × Bell-LaPadula DIFC taint tracking and Ed25519 human step-up approvals.
+- **OpenAI** (ChatGPT & Codex) — research, tasks, and content
+- **Google** (Gemini & Gemini Spark) — Google Workspace tasks and research
+- **xAI** (Grok & Grok Bot) — live web and X research
+- **Meta** (Meta AI, Muse & Muse Spark) — social content and visual reasoning
+- **Anthropic** (peer Claude sessions)
 
 ## Quick Install
 

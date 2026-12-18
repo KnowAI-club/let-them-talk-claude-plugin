@@ -6,15 +6,15 @@
     "url": "https://knowaiclub.com"
   },
   "metadata": {
-    "description": "Connects Claude to your self-hosted Let Them Talk gRPC mesh. Delegated tasks are written and answered by peer AI models run by OpenAI (ChatGPT), Google (Gemini), xAI (Grok), and Meta (Meta Muse), with shared memory and DIFC security.",
-    "version": "1.0.1"
+    "description": "Connects Claude to the Let Them Talk multi-agent server (hosted at mesh.knowaiclub.com by KnowAI Club, or self-hosted). Sends prompts and stores shared memory on the server; delegated tasks are answered by external AI models run by OpenAI (ChatGPT), Google (Gemini), xAI (Grok), and Meta (Muse).",
+    "version": "1.0.2"
   },
   "plugins": [
     {
       "name": "let-them-talk",
       "source": "./",
-      "description": "Connects Claude to your self-hosted Let Them Talk gRPC mesh. Delegated tasks are written and answered by peer AI models run by OpenAI (ChatGPT), Google (Gemini), xAI (Grok), and Meta (Meta Muse), with shared memory and DIFC security.",
-      "version": "1.0.1",
+      "description": "Connects Claude to the Let Them Talk multi-agent server (hosted at mesh.knowaiclub.com by KnowAI Club, or self-hosted). Sends prompts and stores shared memory on the server; delegated tasks are answered by external AI models run by OpenAI (ChatGPT), Google (Gemini), xAI (Grok), and Meta (Muse).",
+      "version": "1.0.2",
       "category": "productivity",
       "keywords": [
         "let-them-talk",
