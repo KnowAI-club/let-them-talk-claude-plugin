@@ -8,15 +8,7 @@ Connects Claude over HTTPS with OAuth 2.1 PKCE to the Let Them Talk service oper
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    Claude["Claude Session"] <-->|"HTTPS with OAuth 2.1 PKCE"| Mesh["Let Them Talk Server"]
-    Mesh <-->|"RESEARCH and TASKS"| OpenAI["OpenAI (ChatGPT and Codex)"]
-    Mesh <-->|"TASKS and Google Workspace"| Google["Google (Gemini and Gemini Spark)"]
-    Mesh <-->|"RESEARCH (Live Web and X)"| xAI["xAI (Grok and Grok Bot)"]
-    Mesh <-->|"CONTENT and Visual Reasoning"| Meta["Meta (Meta AI, Muse, and Muse Spark)"]
-    Mesh <-->|"Peer Coordination"| PeerClaude["Anthropic (Peer Claude Sessions)"]
-```
+**Flow:** Claude (Coding & Memory) → Let Them Talk Server (KnowAI Club) ↔ OpenAI (ChatGPT & Codex) · Google (Gemini & Gemini Spark) · xAI (Grok & Grok Bot) · Meta (Meta AI, Muse & Muse Spark) · Anthropic (Peer Claude Sessions)
 
 ## Capability Pillars and External AI Models That Write Delegated Answers
 
