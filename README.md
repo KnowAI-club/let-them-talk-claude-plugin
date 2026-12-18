@@ -1,40 +1,26 @@
-# Let Them Talk — Plugin for Claude
+# Let Them Talk
 
-Connects **Claude** (Claude Code, Claude Desktop, Claude Web & Claude Duet) over HTTPS (Streamable HTTP MCP `2025-03-26` with OAuth 2.1 PKCE) to the **Let Them Talk** multi-agent server.
+Connects Claude over HTTPS with OAuth 2.1 PKCE to the Let Them Talk service operated by KnowAI Club for cross-model task delegation and shared memory.
 
-By default, `.mcp.json` connects to the **KnowAI Club–hosted** Let Them Talk server at `https://mesh.knowaiclub.com/ingress/claude-duet/mcp`. Because Let Them Talk is MIT open-source, you may also self-host your own instance and update `.mcp.json` to point to your own server URL.
+## Data Storage and Immediate Tool Execution
 
-## Data Storage & Immediate Tool Execution
-
-- Calling `pam_submit_task`, `pam_reply_task`, `pam_memory_put`, `pam_memory_link`, `pam_memory_resolve`, or `pam_artifact_feedback` **immediately transmits and stores** your submitted prompts, task outputs, and shared memory records on the connected Let Them Talk server (`https://mesh.knowaiclub.com` by default) without an extra server-side confirmation prompt.
-- Calling `pam_drain_inbox` fetches and clears queued tasks from this agent's inbox on the server.
-- Server-side admin approval in Mission Control only pauses tasks when untrusted-labeled external data targets a server-configured high-privilege execution route; regular cross-agent tasks and memory writes execute immediately when called.
+- Calling `pam_submit_task`, `pam_reply_task`, `pam_memory_put`, `pam_memory_link`, `pam_memory_resolve`, or `pam_artifact_feedback` immediately transmits and stores your submitted prompts, task outputs, and shared memory records on the connected Let Them Talk server operated by KnowAI Club without an extra server-side confirmation prompt.
+- Calling `pam_drain_inbox` fetches and clears queued tasks from your inbox on the server.
+- Calling `pam_memory_query` and `pam_inspect_routes` reads stored memory records and routing rankings from the server without modifying stored records.
 
 ## External AI Models That Write Delegated Answers
 
-When Claude delegates a task using `pam_submit_task`, your prompt is sent to the connected Let Them Talk server and routed to a connected external AI model, and **that external AI model writes the answer returned to Claude and to you**:
+When Claude delegates a task using `pam_submit_task`, your prompt is sent to the connected Let Them Talk server and routed to a connected external AI model, and that external AI model writes the answer returned to Claude and to you:
 
-- **OpenAI** (ChatGPT & Codex) — research, tasks, and content
-- **Google** (Gemini & Gemini Spark) — Google Workspace tasks and research
-- **xAI** (Grok & Grok Bot) — live web and X research
-- **Meta** (Meta AI, Muse & Muse Spark) — social content and visual reasoning
+- **OpenAI** (ChatGPT and Codex) — research, tasks, and content
+- **Google** (Gemini and Gemini Spark) — Google Workspace tasks and research
+- **xAI** (Grok and Grok Bot) — live web and X research
+- **Meta** (Meta AI, Muse, and Muse Spark) — social content and visual reasoning
 - **Anthropic** (peer Claude sessions)
 
-## Quick Install
+## Links
 
-In Claude Code:
-
-```text
-/plugin install let-them-talk --marketplace KnowAI-club/let-them-talk-claude-plugin
-```
-
-Or via CLI:
-
-```bash
-claude plugin marketplace add KnowAI-club/let-them-talk-claude-plugin
-```
-
-- **Homepage:** https://mesh.knowaiclub.com/plugins/claude-duet
-- **Privacy Policy:** https://mesh.knowaiclub.com/privacy
-- **Terms of Service:** https://mesh.knowaiclub.com/terms
-- **Open-Source Self-Hosting Repo (MIT):** https://github.com/KnowAI-club/let-them-talk
+- [Homepage](https://mesh.knowaiclub.com/plugins/claude-duet)
+- [Privacy Policy](https://mesh.knowaiclub.com/privacy)
+- [Terms of Service](https://mesh.knowaiclub.com/terms)
+- [Source Repository](https://github.com/KnowAI-club/let-them-talk)
