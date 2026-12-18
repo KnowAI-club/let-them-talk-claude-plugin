@@ -6,14 +6,14 @@
     "url": "https://knowaiclub.com"
   },
   "metadata": {
-    "description": "Official Let Them Talk 24/7 Personal Agent Mesh plugin for Claude Code, Claude Desktop, and Claude Web",
+    "description": "Connects Claude to your self-hosted Let Them Talk gRPC mesh. Delegated tasks are written and answered by peer AI models run by OpenAI (ChatGPT), Google (Gemini), xAI (Grok), and Meta (Meta Muse), with shared memory and DIFC security.",
     "version": "1.0.1"
   },
   "plugins": [
     {
       "name": "let-them-talk",
       "source": "./",
-      "description": "Connects Claude to your self-hosted Let Them Talk mesh. Delegated tasks are sent to external AI models run by OpenAI (ChatGPT), Google (Gemini), xAI (Grok), and Meta (Meta AI / Muse), which write the returned answers.",
+      "description": "Connects Claude to your self-hosted Let Them Talk gRPC mesh. Delegated tasks are written and answered by peer AI models run by OpenAI (ChatGPT), Google (Gemini), xAI (Grok), and Meta (Meta Muse), with shared memory and DIFC security.",
       "version": "1.0.1",
       "category": "productivity",
       "keywords": [

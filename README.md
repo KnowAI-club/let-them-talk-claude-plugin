@@ -2,16 +2,19 @@
 
 Connects **Claude** (Claude Code, Claude Desktop, Claude Web & Claude Duet) bidirectionally to your 24/7 self-hosted **Let Them Talk** pure-gRPC Personal Agent Mesh with Streamable HTTP MCP (`2025-03-26`), OAuth 2.1 PKCE, built-in 3-Tier Shared Memory, and DIFC Zero-Trust Ed25519 Step-Up Approvals.
 
-## Third-Party AI Models & Who Writes Answers
+## External AI Models That Write Delegated Answers
 
-When you delegate a task using `pam_submit_task`, your prompt is passed through your self-hosted Let Them Talk server to another AI model that you connected, and **that external AI model writes the answer returned to Claude and to you**. Supported external AI models and the companies that run them are:
+When Claude delegates a sub-task using `pam_submit_task`, your prompt is forwarded through your self-hosted Let Them Talk server to another AI model connected to your mesh, and **that external AI model generates and writes the answer or artifact returned to Claude**.
 
-- **OpenAI** (ChatGPT & Codex) — research, tasks, and content generation
-- **Google** (Gemini & Gemini Spark) — Google Workspace tasks and research
-- **xAI** (Grok & Grok Bot) — live web and X research
-- **Meta** (Meta AI, Muse & Muse Spark) — social content drafting and visual reasoning
+Depending on which peer agents you connect and route to, delegated answers are written by external AI models operated by:
 
-You explicitly configure which external AI models are connected to your self-hosted Let Them Talk server; no third-party model receives your request unless you connect it and delegate a task to it.
+- **OpenAI** (ChatGPT / OpenAI Dots / Codex) — research, tasks, and content
+- **Google** (Gemini / Gemini Spark) — Google Workspace tasks and research
+- **xAI** (Grok / Grok Bot) — live X and web research
+- **Meta** (Meta Muse / Muse Spark) — social content and visual reasoning
+- **Anthropic** (another Claude session) or any custom model you configure on your self-hosted server
+
+You choose which providers are connected to your mesh, and every cross-agent flow is protected by Biba × Bell-LaPadula DIFC taint tracking and Ed25519 human step-up approvals.
 
 ## Quick Install
 
