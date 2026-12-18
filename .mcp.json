@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "let-them-talk": {
+      "type": "http",
+      "url": "https://mesh.knowaiclub.com/ingress/claude-duet/mcp",
+      "oauth": {
+        "clientId": "let-them-talk-claude-duet",
+        "authServerMetadataUrl": "https://mesh.knowaiclub.com/.well-known/oauth-authorization-server",
+        "scopes": "mcp:tools mcp:memory offline_access"
+      }
+    }
+  }
+}
